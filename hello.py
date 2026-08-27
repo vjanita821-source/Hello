@@ -1,3 +1,2 @@
-print ("hello devops")
+print ("hello Git and GitHub!")
 
-print("Hello, Git and GitHub!")
